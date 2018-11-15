@@ -3,7 +3,7 @@ Armada federates access to multiple blackduck instances by re-implementing the p
 The following Blackduck apis are currently implemented:
 
 * [[api/components|api/components]]
-* [[api/projects|api/projectes]]
+* [[api/projects|api/projects]]
 * [[api/codelocations|api/codelocations]]
 * [[api/policy-rules|api/policy-rules]]
 * [[api/users|api/users]]
