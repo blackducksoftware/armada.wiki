@@ -1,6 +1,6 @@
 The api/projects endpoint implements access to project information in the Blackduck instances.
 
-The following HTTP methods are implmented:
+The following HTTP methods are implemented:
 
 * **GET** - Retrieve project information
 
