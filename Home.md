@@ -16,6 +16,6 @@ In addition to the Blackduck apis, armada has a few of its own apis:
 * [[api/all-codelocations|api/all-codelocations]]
 * [[api/all-policy-rules|api/all-policy-rules]]
 * [[api/all-users|api/all-users]]
-* [[stackduck|stackdump]]
+* [[stackdump|stackdump]]
 * [[sethubs|sethubs]]
 * [[model|model]]
