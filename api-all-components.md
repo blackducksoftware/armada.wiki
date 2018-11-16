@@ -1,0 +1,7 @@
+The api/all-components endpoint implements access to component information in the Blackduck instances.  The difference between this endpoint and the standard [[api/components|api/components]] endpoint is the number of items returned.  Since armada is talking to multiple Blackduck instances it is possible a single entry exists in more than one instance.  The standard api/components endpoint will return a single entry which is the response from the first Blackduck instance with actual data.  The api/all-components endpoint will return a list of all responses to the query.  This endpoint also must be provided a identifier to retrieve, so it can not be used to list all components in all Blackduck instances.
+
+The following HTTP methods are implemented:
+
+GET - Retrieve component information
+
+A GET request to the api/all-components/{ID} endpoint will return component information from all Blackduck instances that have a component identifier {ID}.
