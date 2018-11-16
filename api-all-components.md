@@ -5,3 +5,5 @@ The following HTTP methods are implemented:
 GET - Retrieve component information
 
 A GET request to the api/all-components/{ID} endpoint will return component information from all Blackduck instances that have a component identifier {ID}.
+
+NOTE: This endpoint may not exist in later revisions on armada.  It is implemented on a trial basis to test it's usefulness and could be removed if it is found not to add value.
